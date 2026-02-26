@@ -690,6 +690,24 @@ def inject_styles() -> None:
     padding-left: 1.1rem;
   }
 }
+@media (prefers-color-scheme: light) {
+  .stTextInput input::placeholder { color: rgba(255, 255, 255, 0.6) !important; }
+  .stTextInput input, .stSelectbox div[data-baseweb="select"] > div { background: rgba(13, 31, 24, 0.95) !important; color: var(--ink) !important; border: 1px solid var(--line) !important; }
+  .stButton button, [data-testid="stFormSubmitButton"] button { background-color: var(--mint) !important; border: 1px solid var(--line) !important; }
+  .stButton button p, [data-testid="stFormSubmitButton"] button p, [data-testid="stSidebar"] [data-testid="stFormSubmitButton"] button p, [data-testid="stSidebar"] .stButton button p { color: var(--green-dark) !important; font-weight: 800 !important; }
+  .stButton button:hover, [data-testid="stFormSubmitButton"] button:hover { background-color: var(--green) !important; border-color: var(--green) !important; }
+  .stButton button:hover p, [data-testid="stFormSubmitButton"] button:hover p { color: var(--panel) !important; }
+  [data-testid="stDataFrame"], [data-testid="stDataFrame"] div[role="gridcell"], [data-testid="stDataFrame"] div[role="columnheader"] { background-color: var(--panel) !important; color: var(--ink) !important; }
+  [data-testid="stDataFrame"] div[role="columnheader"] { font-weight: 800 !important; color: var(--mint) !important; border-bottom: 1px solid var(--line) !important; }
+  [data-testid="stJson"], [data-testid="stJson"] div, [data-testid="stJson"] * { background-color: transparent !important; }
+  [data-testid="stHeader"] { background: transparent !important; }
+  [data-testid="stHeader"] button * { color: var(--ink) !important; }
+  [data-testid="stExpander"] { background-color: rgba(13, 31, 24, 0.95) !important; border: 1px solid var(--line) !important; border-radius: 12px; }
+  [data-testid="stExpander"] summary, [data-testid="stExpander"] summary:hover { background-color: transparent !important; color: var(--ink) !important; }
+  [data-testid="stExpander"] summary p { color: var(--ink) !important; font-weight: 700 !important; }
+  [data-testid="stExpander"] summary svg { color: var(--ink) !important; }
+  [data-testid="stExpanderDetails"] { background-color: transparent !important; }
+}
 </style>
 """,
         unsafe_allow_html=True,
