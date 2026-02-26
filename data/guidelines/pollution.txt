@@ -1,0 +1,5 @@
+Air Pollution Advisory:
+- Limit outdoor activity when AQI exceeds 200 and use N95 masks when exposure is unavoidable.
+- Schools should reduce outdoor physical activity during severe AQI events.
+- Sensitive groups including asthma and cardiac patients should follow physician action plans.
+- City operations should restrict dust-generating construction and increase roadside watering in hotspots.

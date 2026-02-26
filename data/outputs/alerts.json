@@ -1,0 +1,3 @@
+{"alert_id": "Chennai|2026-02-24 15:42:00|63", "city": "Chennai", "window_end": "2026-02-24 15:42:00", "risk_score": 63.69, "risk_level": "HIGH", "message": "High risk in Chennai (score 63.7). Trigger local preparedness protocol."}
+{"alert_id": "Delhi|2026-02-24 15:43:00|60", "city": "Delhi", "window_end": "2026-02-24 15:43:00", "risk_score": 60.15, "risk_level": "HIGH", "message": "High risk in Delhi (score 60.1). Trigger local preparedness protocol."}
+{"alert_id": "Delhi|2026-02-24 15:50:00|62", "city": "Delhi", "window_end": "2026-02-24 15:50:00", "risk_score": 62.28, "risk_level": "HIGH", "message": "High risk in Delhi (score 62.3). Trigger local preparedness protocol."}

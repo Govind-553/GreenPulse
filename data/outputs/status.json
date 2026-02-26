@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-02-24T16:27:51Z",
+  "requested_backend": "auto",
+  "backend": "pandas",
+  "input_rows": 320,
+  "window_rows": 165,
+  "latest_rows": 5,
+  "alerts_total_in_batch": 3,
+  "alerts_new_logged": 0,
+  "stream_path": "data\\weather_stream.csv"
+}

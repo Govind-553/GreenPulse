@@ -1,0 +1,7 @@
+# Python environment 
+green_env/
+__pycache__/
+
+# Env files 
+.env
+
